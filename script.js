@@ -1,6 +1,6 @@
 const GITHUB_CONFIG = {
-    owner: 'machinerys', // আপনার GitHub ইউজারনেম
-    repo: 'test', // যে রিপোজিটরিতে index.html ও script.js আছে
+    owner: 'nirob-nisho', // আপনার GitHub ইউজারনেম
+    repo: 'iptv-portal', // যে রিপোজিটরিতে index.html ও script.js আছে
     branch: 'main' // ডিফল্ট ব্রাঞ্চ (প্রয়োজনে 'master' করতে পারেন)
 };
 
